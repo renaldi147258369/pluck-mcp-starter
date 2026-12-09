@@ -1,0 +1,5 @@
+https://github.com/renaldi147258369/pluck-mcp-starter
+node pluck.mjs score-hook "Stop buying bitter matcha"
+{
+  "score": 1.62,
+  "verdict": "strong",
