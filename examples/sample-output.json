@@ -1,0 +1,45 @@
+{
+  "capturedAt": "2026-12-09",
+  "source": "Live runs against https://plucklive.com free preview endpoints (/api/v1/*)",
+  "scoreHook":
+    {
+      "score": 1.62,
+      "verdict": "strong",
+      "probabilities": {
+        "0": 0.09743460626040758,
+        "1": 0.3344426598986111,
+        "2": 0.41766716196600695,
+        "3": 0.15045557187497455
+      },
+      "engine": "gemini-decision-1",
+      "latencyMs": 205
+    }
+  ,
+  "domainIntel":
+    {
+      "domain": "plucklive.com",
+      "httpsReachable": true,
+      "httpStatus": 200,
+      "finalUrl": "https://plucklive.com/",
+      "serverHeader": "Vercel",
+      "poweredBy": null,
+      "dnsProvider": "3-get.njalla.fo",
+      "aRecords": [
+        "76.76.21.21"
+      ],
+      "mxRecords": [
+        "mail.plucklive.com"
+      ],
+      "nsRecords": [
+        "3-get.njalla.fo",
+        "2-can.njalla.in",
+        "1-you.njalla.no"
+      ],
+      "hasSpf": false,
+      "spfRecord": null,
+      "hasDmarc": false,
+      "dmarcRecord": null,
+      "securityScore": 50,
+      "latencyMs": 84
+    }
+}
